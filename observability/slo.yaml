@@ -1,0 +1,19 @@
+slos:
+  - name: api_gateway_request_success
+    objective: 99.5
+    window: 30d
+    sli:
+      good: 'sum(rate(http_requests_total{service="api_gateway",status!~"5.."}[5m]))'
+      total: 'sum(rate(http_requests_total{service="api_gateway"}[5m]))'
+  - name: logic_generation_latency
+    objective: 95
+    target_ms: 1500
+    window: 7d
+    sli:
+      metric: 'histogram_quantile(0.95, sum(rate(generation_latency_ms_bucket[5m])) by (le))'
+  - name: tournament_submission_success
+    objective: 99
+    window: 30d
+    sli:
+      good: 'sum(rate(tournament_submit_total{result="accepted"}[5m]))'
+      total: 'sum(rate(tournament_submit_total[5m]))'

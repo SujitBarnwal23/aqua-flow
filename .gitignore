@@ -1,0 +1,39 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Python
+.venv/
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Node
+**/node_modules/
+**/dist/
+*.log
+npm-debug.log*
+
+# Dart / Flutter
+**/.dart_tool/
+**/build/
+**/.packages
+
+# Local tools and archives
+tools/
+*.zip
+
+# Environment files
+.env
+.env.*
+
+# Coverage / reports
+coverage/
+**/coverage/
+
+# Local data artifacts
+logic_service/data/*.db

@@ -1,0 +1,32 @@
+[
+  {
+    "name": "legal_move_to_empty",
+    "from": "B1",
+    "to": "B3",
+    "expected": {"legal": true, "reason": "ok"}
+  },
+  {
+    "name": "illegal_same_bottle",
+    "from": "B1",
+    "to": "B1",
+    "expected": {"legal": false, "reason": "sourceEqualsTarget"}
+  },
+  {
+    "name": "illegal_color_mismatch",
+    "from": "B2",
+    "to": "B1",
+    "expected": {"legal": false, "reason": "colorMismatch"}
+  },
+  {
+    "name": "illegal_source_empty",
+    "from": "B4",
+    "to": "B1",
+    "expected": {"legal": false, "reason": "sourceEmpty"}
+  },
+  {
+    "name": "illegal_locked_bottle",
+    "from": "B5",
+    "to": "B1",
+    "expected": {"legal": false, "reason": "bottleLocked"}
+  }
+]

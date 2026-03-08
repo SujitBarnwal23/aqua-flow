@@ -1,0 +1,11 @@
+global:
+  scrape_interval: 15s
+
+scrape_configs:
+  - job_name: api_gateway
+    static_configs:
+      - targets: ["api_gateway:3000"]
+
+  - job_name: logic_service
+    static_configs:
+      - targets: ["logic_service:8000"]

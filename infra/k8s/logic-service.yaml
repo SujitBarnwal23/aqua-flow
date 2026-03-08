@@ -1,0 +1,40 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: logic-service
+  labels:
+    app: logic-service
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: logic-service
+  template:
+    metadata:
+      labels:
+        app: logic-service
+    spec:
+      containers:
+        - name: logic-service
+          image: aquaflow/logic-service:latest
+          ports:
+            - containerPort: 8000
+          readinessProbe:
+            httpGet:
+              path: /healthz
+              port: 8000
+          livenessProbe:
+            httpGet:
+              path: /healthz
+              port: 8000
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: logic-service
+spec:
+  selector:
+    app: logic-service
+  ports:
+    - port: 8000
+      targetPort: 8000

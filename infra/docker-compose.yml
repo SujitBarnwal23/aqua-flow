@@ -1,0 +1,63 @@
+version: '3.9'
+
+services:
+  postgres:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: aquaflow
+      POSTGRES_PASSWORD: aquaflow
+      POSTGRES_DB: aquaflow
+    ports:
+      - "5432:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U aquaflow"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  redis:
+    image: redis:7
+    ports:
+      - "6379:6379"
+
+  logic_service:
+    build:
+      context: ../logic_service
+    environment:
+      PYTHONUNBUFFERED: '1'
+    ports:
+      - "8000:8000"
+
+  api_gateway:
+    build:
+      context: ../api_gateway
+    environment:
+      HOST: 0.0.0.0
+      PORT: 3000
+      LOGIC_SERVICE_BASE_URL: http://logic_service:8000
+      ACCESS_TOKEN_PRIVATE_KEY_PEM: "REPLACE_WITH_DEV_PRIVATE_KEY"
+      ACCESS_TOKEN_PUBLIC_KEY_PEM: "REPLACE_WITH_DEV_PUBLIC_KEY"
+      ACCESS_TOKEN_KEY_ID: local-kid
+      REFRESH_TOKEN_PRIVATE_KEY_PEM: "REPLACE_WITH_DEV_REFRESH_PRIVATE_KEY"
+      REFRESH_TOKEN_PUBLIC_KEY_PEM: "REPLACE_WITH_DEV_REFRESH_PUBLIC_KEY"
+      REFRESH_TOKEN_KEY_ID: local-refresh-kid
+    depends_on:
+      - logic_service
+      - postgres
+      - redis
+    ports:
+      - "3000:3000"
+
+  prometheus:
+    image: prom/prometheus:latest
+    volumes:
+      - ./prometheus/prometheus.yml:/etc/prometheus/prometheus.yml:ro
+    ports:
+      - "9090:9090"
+
+  grafana:
+    image: grafana/grafana:latest
+    ports:
+      - "3001:3000"
+    depends_on:
+      - prometheus

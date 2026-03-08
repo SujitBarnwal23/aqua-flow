@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0",
+  "unlock_levels": {
+    "HIDDEN": 50,
+    "OIL": 80,
+    "FROZEN": 100,
+    "CHAMELEON": 130,
+    "OVERFLOW": 150
+  },
+  "mixing": {
+    "enabled_level": 150,
+    "max_modifiers": 3,
+    "compatible_pairs": [
+      ["HIDDEN", "FROZEN"],
+      ["HIDDEN", "OVERFLOW"],
+      ["FROZEN", "OVERFLOW"]
+    ]
+  }
+}
