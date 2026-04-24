@@ -1,0 +1,2035 @@
+{
+  "pack_id": "offline-poc-v1",
+  "generated_for": "android_poc_demo",
+  "schema_version": "1.0",
+  "level_count": 20,
+  "levels": [
+    {
+      "id": "L01",
+      "name": "Flow 1",
+      "difficulty_tier": 1,
+      "seed": 2026042501,
+      "schema_version": "1.0",
+      "state_checksum": "55d445727692128b7c4527dc79288797b4a11fe832ea7b5fa2b0f886a504f665",
+      "solver": {
+        "used": "BFS",
+        "solution_length": 5,
+        "solve_ms": 8
+      },
+      "level": {
+        "bottle_capacity": 4,
+        "bottles": [
+          {
+            "id": "B1",
+            "layers": [
+              "COLOR_1",
+              "COLOR_1",
+              "COLOR_1",
+              "COLOR_4"
+            ],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B2",
+            "layers": [
+              "COLOR_2",
+              "COLOR_2",
+              "COLOR_2",
+              "COLOR_3"
+            ],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B3",
+            "layers": [
+              "COLOR_3",
+              "COLOR_3",
+              "COLOR_3",
+              "COLOR_1"
+            ],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B4",
+            "layers": [
+              "COLOR_4",
+              "COLOR_4",
+              "COLOR_4",
+              "COLOR_2"
+            ],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B5",
+            "layers": [],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B6",
+            "layers": [],
+            "flags": {
+              "locked": false
+            }
+          }
+        ],
+        "modifiers": [],
+        "modifier_metadata": {}
+      }
+    },
+    {
+      "id": "L02",
+      "name": "Flow 2",
+      "difficulty_tier": 1,
+      "seed": 2026042602,
+      "schema_version": "1.0",
+      "state_checksum": "61871225d98019a77d53aee2ff9f8bce5c4fa6d92f9cc10759e949a7c892511c",
+      "solver": {
+        "used": "BFS",
+        "solution_length": 7,
+        "solve_ms": 33
+      },
+      "level": {
+        "bottle_capacity": 4,
+        "bottles": [
+          {
+            "id": "B1",
+            "layers": [
+              "COLOR_1",
+              "COLOR_1",
+              "COLOR_1",
+              "COLOR_3"
+            ],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B2",
+            "layers": [
+              "COLOR_2",
+              "COLOR_2"
+            ],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B3",
+            "layers": [
+              "COLOR_3",
+              "COLOR_3",
+              "COLOR_3",
+              "COLOR_4"
+            ],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B4",
+            "layers": [
+              "COLOR_4",
+              "COLOR_2"
+            ],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B5",
+            "layers": [
+              "COLOR_4",
+              "COLOR_2",
+              "COLOR_1",
+              "COLOR_4"
+            ],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B6",
+            "layers": [],
+            "flags": {
+              "locked": false
+            }
+          }
+        ],
+        "modifiers": [],
+        "modifier_metadata": {}
+      }
+    },
+    {
+      "id": "L03",
+      "name": "Flow 3",
+      "difficulty_tier": 1,
+      "seed": 2026042703,
+      "schema_version": "1.0",
+      "state_checksum": "6acd8bf6c18692a384cc72d79ded4e995b0a5702b2eff87af35220f15ce698e8",
+      "solver": {
+        "used": "BFS",
+        "solution_length": 6,
+        "solve_ms": 11
+      },
+      "level": {
+        "bottle_capacity": 4,
+        "bottles": [
+          {
+            "id": "B1",
+            "layers": [
+              "COLOR_1",
+              "COLOR_1",
+              "COLOR_1",
+              "COLOR_4"
+            ],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B2",
+            "layers": [
+              "COLOR_2"
+            ],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B3",
+            "layers": [
+              "COLOR_3",
+              "COLOR_3",
+              "COLOR_3",
+              "COLOR_2"
+            ],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B4",
+            "layers": [
+              "COLOR_4",
+              "COLOR_4",
+              "COLOR_4"
+            ],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B5",
+            "layers": [
+              "COLOR_1",
+              "COLOR_3",
+              "COLOR_2"
+            ],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B6",
+            "layers": [
+              "COLOR_2"
+            ],
+            "flags": {
+              "locked": false
+            }
+          }
+        ],
+        "modifiers": [],
+        "modifier_metadata": {}
+      }
+    },
+    {
+      "id": "L04",
+      "name": "Flow 4",
+      "difficulty_tier": 1,
+      "seed": 2026042804,
+      "schema_version": "1.0",
+      "state_checksum": "e35b23d6d2cc43d6ff9438847a4e6ba188f16faceac69a78c333a76ecd371d0a",
+      "solver": {
+        "used": "BFS",
+        "solution_length": 5,
+        "solve_ms": 5
+      },
+      "level": {
+        "bottle_capacity": 4,
+        "bottles": [
+          {
+            "id": "B1",
+            "layers": [],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B2",
+            "layers": [
+              "COLOR_2",
+              "COLOR_2",
+              "COLOR_1",
+              "COLOR_1"
+            ],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B3",
+            "layers": [
+              "COLOR_3",
+              "COLOR_3",
+              "COLOR_3",
+              "COLOR_2"
+            ],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B4",
+            "layers": [
+              "COLOR_4",
+              "COLOR_4",
+              "COLOR_4",
+              "COLOR_4"
+            ],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B5",
+            "layers": [],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B6",
+            "layers": [
+              "COLOR_2",
+              "COLOR_3",
+              "COLOR_1",
+              "COLOR_1"
+            ],
+            "flags": {
+              "locked": false
+            }
+          }
+        ],
+        "modifiers": [],
+        "modifier_metadata": {}
+      }
+    },
+    {
+      "id": "L05",
+      "name": "Flow 5",
+      "difficulty_tier": 1,
+      "seed": 2026042905,
+      "schema_version": "1.0",
+      "state_checksum": "cf8f89b484bc1d777b137a089f1093cd4bde35868f568c7538815cadcc71bf56",
+      "solver": {
+        "used": "BFS",
+        "solution_length": 5,
+        "solve_ms": 6
+      },
+      "level": {
+        "bottle_capacity": 4,
+        "bottles": [
+          {
+            "id": "B1",
+            "layers": [
+              "COLOR_1",
+              "COLOR_1",
+              "COLOR_1",
+              "COLOR_3"
+            ],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B2",
+            "layers": [
+              "COLOR_2"
+            ],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B3",
+            "layers": [
+              "COLOR_3",
+              "COLOR_3",
+              "COLOR_3"
+            ],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B4",
+            "layers": [
+              "COLOR_4",
+              "COLOR_4",
+              "COLOR_4",
+              "COLOR_1"
+            ],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B5",
+            "layers": [
+              "COLOR_2",
+              "COLOR_2"
+            ],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B6",
+            "layers": [
+              "COLOR_4",
+              "COLOR_2"
+            ],
+            "flags": {
+              "locked": false
+            }
+          }
+        ],
+        "modifiers": [],
+        "modifier_metadata": {}
+      }
+    },
+    {
+      "id": "L06",
+      "name": "Flow 6",
+      "difficulty_tier": 2,
+      "seed": 2026043006,
+      "schema_version": "1.0",
+      "state_checksum": "a37d5fed3d5824747f27ac14c7904ea3d8e546a497dfb30ee27dad9f177c1bcd",
+      "solver": {
+        "used": "BFS",
+        "solution_length": 6,
+        "solve_ms": 22
+      },
+      "level": {
+        "bottle_capacity": 4,
+        "bottles": [
+          {
+            "id": "B1",
+            "layers": [
+              "COLOR_1",
+              "COLOR_1",
+              "COLOR_1",
+              "COLOR_3"
+            ],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B2",
+            "layers": [
+              "COLOR_2",
+              "COLOR_2",
+              "COLOR_2"
+            ],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B3",
+            "layers": [
+              "COLOR_3",
+              "COLOR_3"
+            ],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B4",
+            "layers": [
+              "COLOR_4",
+              "COLOR_4",
+              "COLOR_4",
+              "COLOR_2"
+            ],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B5",
+            "layers": [
+              "COLOR_5",
+              "COLOR_5",
+              "COLOR_5",
+              "COLOR_4"
+            ],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B6",
+            "layers": [
+              "COLOR_5",
+              "COLOR_3"
+            ],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B7",
+            "layers": [
+              "COLOR_1"
+            ],
+            "flags": {
+              "locked": false
+            }
+          }
+        ],
+        "modifiers": [],
+        "modifier_metadata": {}
+      }
+    },
+    {
+      "id": "L07",
+      "name": "Flow 7",
+      "difficulty_tier": 2,
+      "seed": 2026043107,
+      "schema_version": "1.0",
+      "state_checksum": "9daa3d8ded84c03a60daa32922b40de521c6e6239093757527b6ceaa9a50fec0",
+      "solver": {
+        "used": "BFS",
+        "solution_length": 6,
+        "solve_ms": 50
+      },
+      "level": {
+        "bottle_capacity": 4,
+        "bottles": [
+          {
+            "id": "B1",
+            "layers": [
+              "COLOR_1",
+              "COLOR_1",
+              "COLOR_1",
+              "COLOR_5"
+            ],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B2",
+            "layers": [
+              "COLOR_2",
+              "COLOR_2"
+            ],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B3",
+            "layers": [
+              "COLOR_3",
+              "COLOR_3",
+              "COLOR_3",
+              "COLOR_2"
+            ],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B4",
+            "layers": [
+              "COLOR_4",
+              "COLOR_4",
+              "COLOR_4",
+              "COLOR_3"
+            ],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B5",
+            "layers": [
+              "COLOR_5",
+              "COLOR_5",
+              "COLOR_5"
+            ],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B6",
+            "layers": [],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B7",
+            "layers": [
+              "COLOR_4",
+              "COLOR_1",
+              "COLOR_2"
+            ],
+            "flags": {
+              "locked": false
+            }
+          }
+        ],
+        "modifiers": [],
+        "modifier_metadata": {}
+      }
+    },
+    {
+      "id": "L08",
+      "name": "Flow 8",
+      "difficulty_tier": 2,
+      "seed": 2026043208,
+      "schema_version": "1.0",
+      "state_checksum": "375546ce28838570950f8c958cc3c6a71ded1b29abb51e70913434f551cded9b",
+      "solver": {
+        "used": "BFS",
+        "solution_length": 6,
+        "solve_ms": 27
+      },
+      "level": {
+        "bottle_capacity": 4,
+        "bottles": [
+          {
+            "id": "B1",
+            "layers": [
+              "COLOR_1",
+              "COLOR_1"
+            ],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B2",
+            "layers": [
+              "COLOR_2",
+              "COLOR_2",
+              "COLOR_2",
+              "COLOR_2"
+            ],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B3",
+            "layers": [
+              "COLOR_3",
+              "COLOR_3",
+              "COLOR_5"
+            ],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B4",
+            "layers": [
+              "COLOR_4",
+              "COLOR_4",
+              "COLOR_3",
+              "COLOR_3"
+            ],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B5",
+            "layers": [
+              "COLOR_5",
+              "COLOR_5",
+              "COLOR_5"
+            ],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B6",
+            "layers": [
+              "COLOR_4",
+              "COLOR_1"
+            ],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B7",
+            "layers": [
+              "COLOR_4",
+              "COLOR_1"
+            ],
+            "flags": {
+              "locked": false
+            }
+          }
+        ],
+        "modifiers": [],
+        "modifier_metadata": {}
+      }
+    },
+    {
+      "id": "L09",
+      "name": "Flow 9",
+      "difficulty_tier": 2,
+      "seed": 2026043309,
+      "schema_version": "1.0",
+      "state_checksum": "c612d51fee8addd879bb9f54986be8f78c13e52cb676cdcfa33a1eb011fc4466",
+      "solver": {
+        "used": "BFS",
+        "solution_length": 6,
+        "solve_ms": 25
+      },
+      "level": {
+        "bottle_capacity": 4,
+        "bottles": [
+          {
+            "id": "B1",
+            "layers": [
+              "COLOR_1",
+              "COLOR_1"
+            ],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B2",
+            "layers": [
+              "COLOR_2",
+              "COLOR_2",
+              "COLOR_2",
+              "COLOR_3"
+            ],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B3",
+            "layers": [
+              "COLOR_3",
+              "COLOR_3",
+              "COLOR_3",
+              "COLOR_1"
+            ],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B4",
+            "layers": [
+              "COLOR_4",
+              "COLOR_4"
+            ],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B5",
+            "layers": [
+              "COLOR_5",
+              "COLOR_5",
+              "COLOR_5",
+              "COLOR_2"
+            ],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B6",
+            "layers": [],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B7",
+            "layers": [
+              "COLOR_1",
+              "COLOR_5",
+              "COLOR_4",
+              "COLOR_4"
+            ],
+            "flags": {
+              "locked": false
+            }
+          }
+        ],
+        "modifiers": [],
+        "modifier_metadata": {}
+      }
+    },
+    {
+      "id": "L10",
+      "name": "Flow 10",
+      "difficulty_tier": 2,
+      "seed": 2026043410,
+      "schema_version": "1.0",
+      "state_checksum": "cc801149ccb621b56b47726e18a6ec9cdef27085dbd3319c02cf470cd9116197",
+      "solver": {
+        "used": "BFS",
+        "solution_length": 7,
+        "solve_ms": 50
+      },
+      "level": {
+        "bottle_capacity": 4,
+        "bottles": [
+          {
+            "id": "B1",
+            "layers": [
+              "COLOR_1",
+              "COLOR_1",
+              "COLOR_1",
+              "COLOR_2"
+            ],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B2",
+            "layers": [
+              "COLOR_2",
+              "COLOR_2",
+              "COLOR_2"
+            ],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B3",
+            "layers": [
+              "COLOR_3",
+              "COLOR_4"
+            ],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B4",
+            "layers": [
+              "COLOR_4",
+              "COLOR_4",
+              "COLOR_4"
+            ],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B5",
+            "layers": [
+              "COLOR_5",
+              "COLOR_5"
+            ],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B6",
+            "layers": [
+              "COLOR_1",
+              "COLOR_5"
+            ],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B7",
+            "layers": [
+              "COLOR_3",
+              "COLOR_3",
+              "COLOR_5",
+              "COLOR_3"
+            ],
+            "flags": {
+              "locked": false
+            }
+          }
+        ],
+        "modifiers": [],
+        "modifier_metadata": {}
+      }
+    },
+    {
+      "id": "L11",
+      "name": "Flow 11",
+      "difficulty_tier": 3,
+      "seed": 2026043511,
+      "schema_version": "1.0",
+      "state_checksum": "ecae3d401fc6f4c0c148327f580b5cbbe433583c7243a4e3c3ca01521ffe0b89",
+      "solver": {
+        "used": "BFS",
+        "solution_length": 7,
+        "solve_ms": 147
+      },
+      "level": {
+        "bottle_capacity": 4,
+        "bottles": [
+          {
+            "id": "B1",
+            "layers": [
+              "COLOR_1",
+              "COLOR_1",
+              "COLOR_1",
+              "COLOR_5"
+            ],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B2",
+            "layers": [
+              "COLOR_2",
+              "COLOR_2",
+              "COLOR_2",
+              "COLOR_6"
+            ],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B3",
+            "layers": [
+              "COLOR_3",
+              "COLOR_3",
+              "COLOR_3",
+              "COLOR_1"
+            ],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B4",
+            "layers": [
+              "COLOR_4",
+              "COLOR_4",
+              "COLOR_4",
+              "COLOR_4"
+            ],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B5",
+            "layers": [],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B6",
+            "layers": [
+              "COLOR_6",
+              "COLOR_6",
+              "COLOR_6",
+              "COLOR_5"
+            ],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B7",
+            "layers": [
+              "COLOR_2",
+              "COLOR_3",
+              "COLOR_5",
+              "COLOR_5"
+            ],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B8",
+            "layers": [],
+            "flags": {
+              "locked": false
+            }
+          }
+        ],
+        "modifiers": [],
+        "modifier_metadata": {}
+      }
+    },
+    {
+      "id": "L12",
+      "name": "Flow 12",
+      "difficulty_tier": 3,
+      "seed": 2026043612,
+      "schema_version": "1.0",
+      "state_checksum": "f00781f1f073f577d48d8a9fc7f70dc40579c958f1484f4a4297d970600aefc7",
+      "solver": {
+        "used": "BFS",
+        "solution_length": 7,
+        "solve_ms": 87
+      },
+      "level": {
+        "bottle_capacity": 4,
+        "bottles": [
+          {
+            "id": "B1",
+            "layers": [
+              "COLOR_1",
+              "COLOR_1",
+              "COLOR_1",
+              "COLOR_5"
+            ],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B2",
+            "layers": [
+              "COLOR_2",
+              "COLOR_2",
+              "COLOR_2",
+              "COLOR_4"
+            ],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B3",
+            "layers": [
+              "COLOR_3",
+              "COLOR_3",
+              "COLOR_3",
+              "COLOR_2"
+            ],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B4",
+            "layers": [
+              "COLOR_4",
+              "COLOR_4",
+              "COLOR_4"
+            ],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B5",
+            "layers": [
+              "COLOR_5",
+              "COLOR_5"
+            ],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B6",
+            "layers": [
+              "COLOR_6",
+              "COLOR_6",
+              "COLOR_6"
+            ],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B7",
+            "layers": [
+              "COLOR_5"
+            ],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B8",
+            "layers": [
+              "COLOR_3",
+              "COLOR_1",
+              "COLOR_6"
+            ],
+            "flags": {
+              "locked": false
+            }
+          }
+        ],
+        "modifiers": [],
+        "modifier_metadata": {}
+      }
+    },
+    {
+      "id": "L13",
+      "name": "Flow 13",
+      "difficulty_tier": 3,
+      "seed": 2026043713,
+      "schema_version": "1.0",
+      "state_checksum": "97e05f4ce8f4e0ea9d6a74b61a7aab86c4455530e36f7fe81e96a0847dd1aa63",
+      "solver": {
+        "used": "BFS",
+        "solution_length": 9,
+        "solve_ms": 435
+      },
+      "level": {
+        "bottle_capacity": 4,
+        "bottles": [
+          {
+            "id": "B1",
+            "layers": [
+              "COLOR_1",
+              "COLOR_1",
+              "COLOR_1",
+              "COLOR_4"
+            ],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B2",
+            "layers": [
+              "COLOR_2",
+              "COLOR_2",
+              "COLOR_2",
+              "COLOR_4"
+            ],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B3",
+            "layers": [
+              "COLOR_3",
+              "COLOR_3",
+              "COLOR_3",
+              "COLOR_3"
+            ],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B4",
+            "layers": [],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B5",
+            "layers": [
+              "COLOR_5",
+              "COLOR_5",
+              "COLOR_5",
+              "COLOR_4"
+            ],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B6",
+            "layers": [
+              "COLOR_6",
+              "COLOR_6"
+            ],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B7",
+            "layers": [
+              "COLOR_1",
+              "COLOR_6",
+              "COLOR_2"
+            ],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B8",
+            "layers": [
+              "COLOR_5",
+              "COLOR_6",
+              "COLOR_4"
+            ],
+            "flags": {
+              "locked": false
+            }
+          }
+        ],
+        "modifiers": [],
+        "modifier_metadata": {}
+      }
+    },
+    {
+      "id": "L14",
+      "name": "Flow 14",
+      "difficulty_tier": 3,
+      "seed": 2026043814,
+      "schema_version": "1.0",
+      "state_checksum": "4338704c1e0192cc62c87afec75949320e277d7f2d6aace8a56e3fb5d90d4521",
+      "solver": {
+        "used": "BFS",
+        "solution_length": 9,
+        "solve_ms": 652
+      },
+      "level": {
+        "bottle_capacity": 4,
+        "bottles": [
+          {
+            "id": "B1",
+            "layers": [
+              "COLOR_1",
+              "COLOR_1",
+              "COLOR_1",
+              "COLOR_5"
+            ],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B2",
+            "layers": [],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B3",
+            "layers": [
+              "COLOR_3",
+              "COLOR_3",
+              "COLOR_3",
+              "COLOR_4"
+            ],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B4",
+            "layers": [
+              "COLOR_4",
+              "COLOR_4",
+              "COLOR_4",
+              "COLOR_6"
+            ],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B5",
+            "layers": [
+              "COLOR_5",
+              "COLOR_5",
+              "COLOR_5",
+              "COLOR_2"
+            ],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B6",
+            "layers": [
+              "COLOR_6",
+              "COLOR_6",
+              "COLOR_6",
+              "COLOR_2"
+            ],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B7",
+            "layers": [
+              "COLOR_3",
+              "COLOR_2"
+            ],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B8",
+            "layers": [
+              "COLOR_1",
+              "COLOR_2"
+            ],
+            "flags": {
+              "locked": false
+            }
+          }
+        ],
+        "modifiers": [],
+        "modifier_metadata": {}
+      }
+    },
+    {
+      "id": "L15",
+      "name": "Flow 15",
+      "difficulty_tier": 3,
+      "seed": 2026043915,
+      "schema_version": "1.0",
+      "state_checksum": "f29d01afe3ee746c96b0ef2619680ea6203086717e02d21112fa366005edca76",
+      "solver": {
+        "used": "BFS",
+        "solution_length": 9,
+        "solve_ms": 230
+      },
+      "level": {
+        "bottle_capacity": 4,
+        "bottles": [
+          {
+            "id": "B1",
+            "layers": [
+              "COLOR_1",
+              "COLOR_1",
+              "COLOR_1"
+            ],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B2",
+            "layers": [
+              "COLOR_2",
+              "COLOR_2",
+              "COLOR_5"
+            ],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B3",
+            "layers": [
+              "COLOR_3",
+              "COLOR_3",
+              "COLOR_3",
+              "COLOR_1"
+            ],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B4",
+            "layers": [
+              "COLOR_4",
+              "COLOR_4",
+              "COLOR_4",
+              "COLOR_5"
+            ],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B5",
+            "layers": [
+              "COLOR_5"
+            ],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B6",
+            "layers": [
+              "COLOR_6",
+              "COLOR_6",
+              "COLOR_6",
+              "COLOR_2"
+            ],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B7",
+            "layers": [
+              "COLOR_4",
+              "COLOR_3"
+            ],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B8",
+            "layers": [
+              "COLOR_6",
+              "COLOR_2",
+              "COLOR_5"
+            ],
+            "flags": {
+              "locked": false
+            }
+          }
+        ],
+        "modifiers": [],
+        "modifier_metadata": {}
+      }
+    },
+    {
+      "id": "L16",
+      "name": "Flow 16",
+      "difficulty_tier": 4,
+      "seed": 2026044016,
+      "schema_version": "1.0",
+      "state_checksum": "d0840921409e9fdb52a6889e12147a796a901e4753ac986f0b30d19e29ff0872",
+      "solver": {
+        "used": "IDASTAR",
+        "solution_length": 15,
+        "solve_ms": 60
+      },
+      "level": {
+        "bottle_capacity": 4,
+        "bottles": [
+          {
+            "id": "B1",
+            "layers": [
+              "COLOR_1",
+              "COLOR_1",
+              "COLOR_1",
+              "COLOR_3"
+            ],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B2",
+            "layers": [
+              "COLOR_2",
+              "COLOR_2",
+              "COLOR_2"
+            ],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B3",
+            "layers": [
+              "COLOR_3",
+              "COLOR_3"
+            ],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B4",
+            "layers": [
+              "COLOR_4",
+              "COLOR_1",
+              "COLOR_3"
+            ],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B5",
+            "layers": [
+              "COLOR_5",
+              "COLOR_5",
+              "COLOR_5",
+              "COLOR_4"
+            ],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B6",
+            "layers": [
+              "COLOR_6",
+              "COLOR_6",
+              "COLOR_6",
+              "COLOR_5"
+            ],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B7",
+            "layers": [
+              "COLOR_7",
+              "COLOR_7",
+              "COLOR_7",
+              "COLOR_2"
+            ],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B8",
+            "layers": [],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B9",
+            "layers": [
+              "COLOR_4",
+              "COLOR_6",
+              "COLOR_7",
+              "COLOR_4"
+            ],
+            "flags": {
+              "locked": false
+            }
+          }
+        ],
+        "modifiers": [],
+        "modifier_metadata": {}
+      }
+    },
+    {
+      "id": "L17",
+      "name": "Flow 17",
+      "difficulty_tier": 4,
+      "seed": 2026044130,
+      "schema_version": "1.0",
+      "state_checksum": "a21e5318c589d23601e0252b307d2e9b6fccdfb0f40ee43e70dd5505c51516b4",
+      "solver": {
+        "used": "IDASTAR",
+        "solution_length": 12,
+        "solve_ms": 31
+      },
+      "level": {
+        "bottle_capacity": 4,
+        "bottles": [
+          {
+            "id": "B1",
+            "layers": [
+              "COLOR_1",
+              "COLOR_1",
+              "COLOR_1"
+            ],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B2",
+            "layers": [
+              "COLOR_2",
+              "COLOR_2"
+            ],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B3",
+            "layers": [
+              "COLOR_3",
+              "COLOR_3",
+              "COLOR_1",
+              "COLOR_6"
+            ],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B4",
+            "layers": [
+              "COLOR_4",
+              "COLOR_4",
+              "COLOR_4",
+              "COLOR_4"
+            ],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B5",
+            "layers": [
+              "COLOR_5",
+              "COLOR_5",
+              "COLOR_5",
+              "COLOR_3"
+            ],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B6",
+            "layers": [
+              "COLOR_6"
+            ],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B7",
+            "layers": [
+              "COLOR_7",
+              "COLOR_7",
+              "COLOR_7"
+            ],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B8",
+            "layers": [
+              "COLOR_2",
+              "COLOR_3",
+              "COLOR_6"
+            ],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B9",
+            "layers": [
+              "COLOR_6",
+              "COLOR_5",
+              "COLOR_2",
+              "COLOR_7"
+            ],
+            "flags": {
+              "locked": false
+            }
+          }
+        ],
+        "modifiers": [],
+        "modifier_metadata": {}
+      }
+    },
+    {
+      "id": "L18",
+      "name": "Flow 18",
+      "difficulty_tier": 4,
+      "seed": 2026044218,
+      "schema_version": "1.0",
+      "state_checksum": "bbdc5e1415729a21807bd62e12e633deef05bdadd766fc79ce344ec794057578",
+      "solver": {
+        "used": "IDASTAR",
+        "solution_length": 12,
+        "solve_ms": 38
+      },
+      "level": {
+        "bottle_capacity": 4,
+        "bottles": [
+          {
+            "id": "B1",
+            "layers": [
+              "COLOR_1",
+              "COLOR_1",
+              "COLOR_1"
+            ],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B2",
+            "layers": [
+              "COLOR_2",
+              "COLOR_2",
+              "COLOR_2",
+              "COLOR_6"
+            ],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B3",
+            "layers": [
+              "COLOR_3",
+              "COLOR_3",
+              "COLOR_2",
+              "COLOR_4"
+            ],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B4",
+            "layers": [
+              "COLOR_4",
+              "COLOR_4",
+              "COLOR_4"
+            ],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B5",
+            "layers": [
+              "COLOR_5",
+              "COLOR_5"
+            ],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B6",
+            "layers": [
+              "COLOR_6",
+              "COLOR_6",
+              "COLOR_5"
+            ],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B7",
+            "layers": [
+              "COLOR_7",
+              "COLOR_7",
+              "COLOR_7",
+              "COLOR_7"
+            ],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B8",
+            "layers": [
+              "COLOR_3",
+              "COLOR_1"
+            ],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B9",
+            "layers": [
+              "COLOR_3",
+              "COLOR_6",
+              "COLOR_5"
+            ],
+            "flags": {
+              "locked": false
+            }
+          }
+        ],
+        "modifiers": [],
+        "modifier_metadata": {}
+      }
+    },
+    {
+      "id": "L19",
+      "name": "Flow 19",
+      "difficulty_tier": 4,
+      "seed": 2026044319,
+      "schema_version": "1.0",
+      "state_checksum": "3c0ebc990ae4edd0f68926f90b381620ebc93a5da79a45fa4fa8d98b5fbe2f02",
+      "solver": {
+        "used": "BFS",
+        "solution_length": 10,
+        "solve_ms": 916
+      },
+      "level": {
+        "bottle_capacity": 4,
+        "bottles": [
+          {
+            "id": "B1",
+            "layers": [
+              "COLOR_1",
+              "COLOR_1",
+              "COLOR_1"
+            ],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B2",
+            "layers": [
+              "COLOR_2",
+              "COLOR_2",
+              "COLOR_2",
+              "COLOR_7"
+            ],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B3",
+            "layers": [
+              "COLOR_3",
+              "COLOR_3"
+            ],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B4",
+            "layers": [
+              "COLOR_4",
+              "COLOR_4",
+              "COLOR_3"
+            ],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B5",
+            "layers": [
+              "COLOR_5",
+              "COLOR_5",
+              "COLOR_5"
+            ],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B6",
+            "layers": [
+              "COLOR_6",
+              "COLOR_6",
+              "COLOR_6",
+              "COLOR_4"
+            ],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B7",
+            "layers": [
+              "COLOR_7",
+              "COLOR_7",
+              "COLOR_3",
+              "COLOR_4"
+            ],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B8",
+            "layers": [
+              "COLOR_2",
+              "COLOR_5",
+              "COLOR_6",
+              "COLOR_1"
+            ],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B9",
+            "layers": [
+              "COLOR_7"
+            ],
+            "flags": {
+              "locked": false
+            }
+          }
+        ],
+        "modifiers": [],
+        "modifier_metadata": {}
+      }
+    },
+    {
+      "id": "L20",
+      "name": "Flow 20",
+      "difficulty_tier": 4,
+      "seed": 2026044420,
+      "schema_version": "1.0",
+      "state_checksum": "0577b4efc5ddf973425abaf0f5a1adf4bc4aeffac44a3e3779146465bf2a2fe7",
+      "solver": {
+        "used": "IDASTAR",
+        "solution_length": 16,
+        "solve_ms": 58
+      },
+      "level": {
+        "bottle_capacity": 4,
+        "bottles": [
+          {
+            "id": "B1",
+            "layers": [
+              "COLOR_1",
+              "COLOR_1",
+              "COLOR_1",
+              "COLOR_6"
+            ],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B2",
+            "layers": [
+              "COLOR_2",
+              "COLOR_2"
+            ],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B3",
+            "layers": [
+              "COLOR_3",
+              "COLOR_3",
+              "COLOR_5"
+            ],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B4",
+            "layers": [
+              "COLOR_4",
+              "COLOR_4",
+              "COLOR_4",
+              "COLOR_7"
+            ],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B5",
+            "layers": [
+              "COLOR_5",
+              "COLOR_5",
+              "COLOR_2"
+            ],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B6",
+            "layers": [
+              "COLOR_6",
+              "COLOR_6",
+              "COLOR_6",
+              "COLOR_3"
+            ],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B7",
+            "layers": [
+              "COLOR_7",
+              "COLOR_7",
+              "COLOR_7",
+              "COLOR_5"
+            ],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B8",
+            "layers": [],
+            "flags": {
+              "locked": false
+            }
+          },
+          {
+            "id": "B9",
+            "layers": [
+              "COLOR_1",
+              "COLOR_4",
+              "COLOR_3",
+              "COLOR_2"
+            ],
+            "flags": {
+              "locked": false
+            }
+          }
+        ],
+        "modifiers": [],
+        "modifier_metadata": {}
+      }
+    }
+  ]
+}
